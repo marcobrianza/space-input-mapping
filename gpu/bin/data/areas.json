@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "device_serial": "",
+  "camera_generation": 2,
+  "depth_alpha": 0.45,
+  "view_mode": 0,
+  "coordinate_space": "depth_normalized",
+  "next_id": 1,
+  "areas": []
+}
