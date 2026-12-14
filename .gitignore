@@ -1,0 +1,22 @@
+# Dependencies and generated output
+/framework/
+/vendor/
+/native-gpu/
+/build-driver-gpu/
+/dist/
+/gpu/build/
+/gpu/bin/*.app/
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+xcuserdata/
+*.xcuserstate
+/tests/blob-tracking
+/tests/device-choice
+/tests/mqtt-blobs
+/tests/area-detection
+/tests/depth-diagnostic
+/tests/mqtt-auth-tls
+/tests/mqtt-smoke
+/tests/mqtt-named-xy
